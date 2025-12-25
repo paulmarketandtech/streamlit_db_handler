@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - /home/paul/coding/python/ai_bitch/db_hub/historical_stock_data.db:/app/hub.db
+    env_file: .env

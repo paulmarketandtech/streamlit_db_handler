@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+.env
+logs/
+*.log
+tests/
+env/
+.env/
+venv/
+.venv/
+*.md
